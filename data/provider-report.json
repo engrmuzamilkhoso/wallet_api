@@ -1,0 +1,7 @@
+{
+  "date": "2026-12-10",
+  "payments": [
+    { "reference": "ref_157d1d00-c366-4bb7-a3e6-96e9468c7130", "amountMinor": 1000000, "currency": "NGN" },
+    { "reference": "ref_51d3a2e3-f9a4-4892-8622-86fb0fff7d9d", "amountMinor": 500000, "currency": "NGN" }
+  ]
+}
